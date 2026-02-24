@@ -1,0 +1,351 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #1e3a8a;
+    --accent: #facc15;
+    --bg-light: #f9fafb;
+    --text-dark: #111827;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    background: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: var(--primary);
+    position: sticky;
+    top: 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    left: 0;
+    bottom: -4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+section {
+    min-height: 100vh;
+    padding: 100px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.section-title {
+    margin-bottom: 35px;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.home {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("./images/home-bg.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.home span {
+    color: var(--accent);
+}
+
+
+.home p {
+    margin-bottom: 50px;   
+}
+
+.about {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("./images/about-bg.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.about-container {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.about img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+#skills {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("./images/skills-bg.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.skill-list {
+    list-style: square;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.btn {
+    padding: 12px 26px;
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.card .btn {
+  margin-top: 15px; 
+  display: inline-block; 
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 35px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 16px;
+    transition: 0.3s;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+.card:nth-child(1) {
+    background:
+        linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url("./images/project1_bg_jpg.png") center/cover no-repeat;
+}
+
+.card:nth-child(2) {
+    background:
+        linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url("./images/project2_bg_jpg.webp") center/cover no-repeat;
+}
+
+.card:nth-child(3) {
+    background:
+        linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url("./images/project3_bg_jpg.png") center/cover no-repeat;
+}
+
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.85);
+}
+
+.overlay-box {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    max-width: 400px;
+}
+
+
+.contact {
+    background: #f3f4f6;
+}
+
+.contact-container {
+    max-width: 600px;
+    width: 100%;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 70px 20px;
+    }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+.profile-pic:active {
+  animation-name: bounce;
+  animation-duration: 0.6s;
+}
+
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-20px); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.about-text::first-line {
+    color: red;              
+    font-variant: small-caps; 
+    font-size: 19px;         
+}
+
+.toggle {
+  display: none;
+}
+
+
+.hidden-content {
+    max-height: 0;               
+    overflow: hidden;             
+    padding: 0;                   
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    
+    border: 2px solid black;
+    background-color: lightblue;
+    border-radius: 8px;           
+    margin-top: 15px;
+}
+
+
+.toggle:checked + .btn + .hidden-content {
+    max-height: 500px;             
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+}
+
+.skill-list li {
+    width: 100px;                
+    height: 50px;                
+    background-color: #1e3a8a;   
+    color: white;
+    display: flex;              
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: width 1s, height 1s, background-color 0.8s, transform 0.5s;
+    cursor: pointer;
+}
+
+.skill-list li:hover {
+    width: 200px;                
+    height: 70px;                
+    background-color: var(--accent); 
+    transform: scale(1.05);      
+}

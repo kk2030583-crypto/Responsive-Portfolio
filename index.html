@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuruba Keerthana | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Kuruba Keerthana</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <div>
+    <h2>Hello, I'm <span>Kuruba Keerthana</span></h2>
+    <p>Aspiring Web Developer creating responsive websites.</p>
+    <a href="#projects" class="btn home-btn">View Projects</a>
+  </div>
+</section>
+
+<script>
+function openOverlay(id) {
+  document.getElementById(id).style.display = 'flex';
+}
+
+function closeOverlay(id) {
+  document.getElementById(id).style.display = 'none';
+}
+</script>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-container">
+    <a href="#about">
+      <img src="images/profile.jpg" alt="Profile" class="profile-pic">
+    </a>
+    <p class="about-text">
+       I am a CSE(Artificial Intelligence & Machine Learning) student passionate about web development and creating innovative digital solutions. I enjoy designing and building responsive, user-friendly websites using modern technologies such as HTML, CSS, and JavaScript. I am always eager to learn new tools and frameworks to improve my skills and stay updated with industry trends.
+       I focus on writing clean, efficient code and developing websites that provide a smooth and engaging user experience across all devices. My goal is to grow as a full-stack developer and contribute to meaningful projects that make a positive impact.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+
+  <ul class="skill-list">
+    <li>C</li>
+    <li>My Sql</li>
+    <li>Java</li>
+    <li>Python</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="card">
+      <h3>Project 1</h3>
+      <p>Business What's App Chat Analyzer</p>
+
+      <input type="checkbox" id="p1-toggle" class="toggle">
+      <label for="p1-toggle" class="btn">View</label>
+
+    
+      <div class="hidden-content">
+        <p>This project works similar to an online shopping platform, but instead of being a mobile app, 
+        it is developed as a website for purchasing products. Customers can browse products, view details, 
+        and provide feedback after purchase.</p>
+      </div>
+    </div>
+
+ 
+    <div class="card">
+      <h3>Project 2</h3>
+      <p>Music Blockchain Platform</p>
+
+      <input type="checkbox" id="p2-toggle" class="toggle">
+      <label for="p2-toggle" class="btn">View</label>
+
+      <div class="hidden-content">
+        <p>This platform enables users or fans to send money directly to the artist’s account without middlemen. 
+        Blockchain technology ensures secure records of song ownership, transactions, and artist details. 
+        Phantom wallet integration allows secure, fast payments between users and artists.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Project 3</h3>
+      <p>Hugging Face Transformers</p>
+
+      <input type="checkbox" id="p3-toggle" class="toggle">
+      <label for="p3-toggle" class="btn">View</label>
+
+      <div class="hidden-content">
+        <p>Hugging Face Transformers provides pre-trained AI models for translation, text generation, and sentiment analysis. 
+        It uses Transformer architecture to understand text context, helping developers build AI applications like chatbots and language tools.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-container">
+    <form>
+
+      <input type="text" placeholder="First Name" required>
+      <input type="text" placeholder="Last Name" required>
+
+      <input type="email" placeholder="Email" required>
+      <input type="tel" placeholder="Phone Number">
+
+      <select required>
+        <option value="">Select Subject</option>
+        <option>Project Inquiry</option>
+        <option>Job Opportunity</option>
+        <option>Freelance Work</option>
+        <option>Other</option>
+      </select>
+
+      <textarea rows="4" placeholder="Message"></textarea>
+
+      <input type="file">
+
+      <p>Preferred Contact Method:</p>
+      <label><input type="radio" name="contact_method"> Email</label>
+      <label><input type="radio" name="contact_method"> Phone</label>
+
+      <label>
+        <input type="checkbox" required> I agree to terms & conditions
+      </label>
+
+      <button class="btn" type="submit">Send Message</button>
+
+    </form>
+  </div>
+</section>
